@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Uma experiência 3D cinematográfica com scroll narrativo sobre iceberg, oceano e infraestruturas digitais submersas."
+    />
+    <title>Iceberg Digital</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="experience" aria-label="Experiência 3D cinematográfica"></canvas>
+      <main id="story" aria-live="polite">
+        <section class="chapter" data-scene="0">
+          <p class="eyebrow">Cena 01</p>
+          <h1>Superfície do oceano</h1>
+          <p>O visível parece calmo: luz baixa, névoa fria e ondas largas sobre um sistema muito maior.</p>
+        </section>
+        <section class="chapter" data-scene="1">
+          <p class="eyebrow">Cena 02</p>
+          <h2>Ponta do iceberg</h2>
+          <p>A parte acima da água é só o resumo brilhante de uma arquitetura oculta.</p>
+        </section>
+        <section class="chapter" data-scene="2">
+          <p class="eyebrow">Cena 03</p>
+          <h2>Mergulho</h2>
+          <p>A câmera desce. O azul perde calor, as partículas viram coordenadas e a escala muda.</p>
+        </section>
+        <section class="chapter" data-scene="3">
+          <p class="eyebrow">Cena 04</p>
+          <h2>Estruturas de IA submersas</h2>
+          <p>Torres, cabos e módulos aparecem como uma cidade silenciosa treinando no fundo.</p>
+        </section>
+        <section class="chapter" data-scene="4">
+          <p class="eyebrow">Cena 05</p>
+          <h2>Núcleo profundo digital</h2>
+          <p>No centro, luz e lógica pulsam: o oceano vira circuito, memória e decisão.</p>
+        </section>
+      </main>
+      <div id="loader">carregando modelos</div>
+      <div id="webgl-fallback" hidden>
+        <strong>Experiência 3D indisponível neste dispositivo.</strong>
+        <span>A narrativa continua em modo leve com as cenas textuais.</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
